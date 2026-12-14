@@ -71,15 +71,6 @@
 </tbody>
 </table>
 
-### <a href="https://spdly.eu.cc/project/dc-code">DC-Code — Digital Communication Worked Examples</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>About</b></td><td align="left">Digital communication worked examples in MATLAB: BFSK, BPSK and QPSK, DSSS, FDM and TDMA, cyclic codes, framing, and the bit and carrier routines underneath.</td></tr>
-<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/dc-code">spdly.eu.cc/project/dc-code</a></td></tr>
-</tbody>
-</table>
-
 ### <a href="https://spdly.eu.cc/project/slope-modulator">Delay-Based Slope Sign Modulator and Demodulator</a>
 
 <table>
@@ -136,12 +127,12 @@
 </tbody>
 </table>
 
-### <a href="https://spdly.eu.cc/project/lyme">Lyme — Time Series to Digital Twin</a>
+### <a href="https://spdly.eu.cc/project/lora-mesh">LoRa Mesh Network at 433 MHz</a>
 
 <table>
 <tbody>
-<tr><td align="left"><b>About</b></td><td align="left">A Python toolkit that turns time-series observations into an operational model and an executable digital twin: alignment, lagged influence, state machines and equations.</td></tr>
-<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/lyme">spdly.eu.cc/project/lyme</a></td></tr>
+<tr><td align="left"><b>About</b></td><td align="left">A 433 MHz LoRa network measured across a campus with ESP32 and Ra-02 radios, then a relay-and-adaptive-rate protocol tested in an ns-3 simulation calibrated to those measurements.</td></tr>
+<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/lora-mesh">spdly.eu.cc/project/lora-mesh</a></td></tr>
 </tbody>
 </table>
 
@@ -151,15 +142,6 @@
 <tbody>
 <tr><td align="left"><b>About</b></td><td align="left">An online store for healthcare uniforms: scrubs and lab coats built from fabric, collar, colour and fit, with bulk embroidery orders and an admin side.</td></tr>
 <tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/medistitch">spdly.eu.cc/project/medistitch</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://spdly.eu.cc/project/muf-calculator">MUF and Skip Distance — Ionospheric Calculator</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>About</b></td><td align="left">A browser tool for maximum usable frequency and skip distance on an HF path, with the ionospheric geometry drawn from the computed values.</td></tr>
-<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/muf-calculator">spdly.eu.cc/project/muf-calculator</a></td></tr>
 </tbody>
 </table>
 
@@ -223,24 +205,6 @@
 <tbody>
 <tr><td align="left"><b>About</b></td><td align="left">Twenty drop-in CSS themes for an existing HTML page, each with its own layout and typography, with a live demo for every theme and downloads behind a sign-in.</td></tr>
 <tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/skinkit">spdly.eu.cc/project/skinkit</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://spdly.eu.cc/project/spdly-cms">Spdly CMS — Static-First Content System</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>About</b></td><td align="left">A static-first content system built around a site move: static public pages, an admin workspace for editing, and a Firebase boundary for content and authentication.</td></tr>
-<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/spdly-cms">spdly.eu.cc/project/spdly-cms</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://spdly.eu.cc/project/spdly-blog">spdly.blog — Blog with an Admin Side</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>About</b></td><td align="left">A blog with an editor behind an admin side: posts stored as records, the public side served as static pages, and authentication in front of the writing.</td></tr>
-<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/spdly-blog">spdly.eu.cc/project/spdly-blog</a></td></tr>
 </tbody>
 </table>
 
