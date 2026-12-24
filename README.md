@@ -163,6 +163,16 @@
 </tbody>
 </table>
 
+### <a href="https://spdly.eu.cc/project/ohmies">Ohmies — PCB Automation for KiCad 10</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>About</b></td><td align="left">Open-source KiCad 10 plugin that automates PCB layout — circuit-aware placement, one-to-four-layer GPU or CPU routing, copper pours, silkscreen, impedance and SI/PI checks, and JLCPCB/PCBWay fabrication audits.</td></tr>
+<tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/ohmies">spdly.eu.cc/project/ohmies</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/spdly-studios/ohmies">spdly-studios/ohmies</a></td></tr>
+</tbody>
+</table>
+
 ### <a href="https://spdly.eu.cc/project/oeur">OEUR — Wireless Occupancy Estimation via RSSI Signal Processing</a>
 
 <table>
