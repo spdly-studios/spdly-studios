@@ -167,7 +167,7 @@
 
 <table>
 <tbody>
-<tr><td align="left"><b>About</b></td><td align="left">Open-source KiCad 10 plugin that automates PCB layout — circuit-aware placement, one-to-four-layer GPU or CPU routing, copper pours, silkscreen, impedance and SI/PI checks, and JLCPCB/PCBWay fabrication audits.</td></tr>
+<tr><td align="left"><b>About</b></td><td align="left">Source-available KiCad 10 plugin that automates PCB layout — circuit-aware placement, one-to-four-layer GPU or CPU routing, copper pours, silkscreen, impedance and SI/PI checks, JLCPCB/PCBWay fabrication audits, and a GPU path-traced 3D view of the finished board.</td></tr>
 <tr><td align="left"><b>Project</b></td><td align="left"><a href="https://spdly.eu.cc/project/ohmies">spdly.eu.cc/project/ohmies</a></td></tr>
 <tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/spdly-studios/ohmies">spdly-studios/ohmies</a></td></tr>
 </tbody>
